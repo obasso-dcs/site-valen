@@ -180,6 +180,7 @@ section + section { border-top: 1px solid var(--line); }
 }
 .patch { width: min(210px, 70%); aspect-ratio: 1; margin-inline: auto; display: block; filter: drop-shadow(0 10px 18px rgba(0,0,0,.5)); transition: transform .3s ease; }
 .mission:hover .patch { transform: rotate(-3deg) scale(1.04); }
+.patch.tbd { border-radius: 50%; border: 2px dashed var(--line); filter: none; display: grid; place-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--slate); text-align: center; }
 .mission h3 { font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.15; }
 dl.meta { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 15px; }
 dl.meta dt { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); padding-top: 2px; }
@@ -511,8 +512,13 @@ footer p { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; colo
           <h3>Operação Midnight Club</h3>
         </div></article>
         <article class="card mission lockable" data-mission="seco5"><div class="in">
-          <img class="patch" src="img/patch-bunker-busters.webp" alt="Patch da missão Bunker Busters: uma piloto de cabelo azul de chapéu de caubói montada numa bomba antibunker, ao pôr do sol, com caças e uma explosão ao fundo">
+          <div class="patch tbd" aria-hidden="true">Emblema<br>em breve</div>
           <span class="label">MISSÃO 5</span>
+          <h3>Operação Mazart</h3>
+        </div></article>
+        <article class="card mission lockable" data-mission="seco6"><div class="in">
+          <img class="patch" src="img/patch-bunker-busters.webp" alt="Patch da missão Bunker Busters: uma piloto de cabelo azul de chapéu de caubói montada numa bomba antibunker, ao pôr do sol, com caças e uma explosão ao fundo">
+          <span class="label">MISSÃO 6</span>
           <h3>Bunker Busters</h3>
         </div></article>
       </div>
